@@ -1,6 +1,10 @@
 
 # proofrail-x402-example
 
+[![ARL check](https://arlcoin.io/api/v1/verifications/0xae7ae22c958bf257fb33273d27ac2dda701ca6de8fb94cab85ed1a1306fd3931/badge.svg)](https://arlcoin.io/verify/?id=0xae7ae22c958bf257fb33273d27ac2dda701ca6de8fb94cab85ed1a1306fd3931)
+
+The tests at commit 8015ebeb1e4e304c4e5d69f92e78872606982bda were independently re-run and signed.
+
 A minimal buyer for the Proof Rail payee check over x402.
 
 Proof Rail tells an agent whether a wallet is verified to belong to the payee it expects, before it sends funds. Each check costs 0.01 USDC on Base mainnet and returns a signed receipt (PRC-...).
