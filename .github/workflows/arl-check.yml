@@ -1,0 +1,17 @@
+name: ARL check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  arl:
+    runs-on: ubuntu-latest
+    steps:
+      # Staked validators re-run the tests of this exact commit and sign the result.
+      # No key and no secret; the step prints the public proof page.
+      # Pinned to a commit of armanalabsai/arlcoin.io (actions/verify as of 2026-12-06).
+      - uses: armanalabsai/arlcoin.io/actions/verify@2b670a58f9536e61cbce0fb0da8bdfed333a5c58
+        with:
+          runtime: node
